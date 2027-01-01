@@ -1,0 +1,6 @@
+# Allow-list: only what the image needs. Keeps secrets (.env) and local artefacts out.
+*
+!pyproject.toml
+!app/
+**/__pycache__
+**/*.py[cod]
